@@ -14,13 +14,13 @@ Executa o pipeline completo de deploy para uma ou mais stacks Terraform:
 
 ## Identificando as stacks
 
-O projeto fica em `/Users/kenerry/Repositories/dvn-workshop-maio/`. As stacks são diretórios na raiz do projeto que:
+O projeto fica em `/Users/pablosilva/workshop/dvn-workshop-maio/`. As stacks são diretórios na raiz do projeto que:
 - Contêm arquivos `*.tf`
 - **Não** se chamam `remote-backend` ou qualquer variação (ex: `00-remote-backend`, `remote_backend`, `01-remote-backend-stack-ai`, `00-remote-backend-stack-ai`) — essas devem ser sempre ignoradas
 
 Para listar as stacks disponíveis:
 ```bash
-ls -d /Users/kenerry/Repositories/dvn-workshop-maio/*/
+ls -d /Users/pablosilva/workshop/dvn-workshop-maio/*/
 ```
 
 ## Argumentos

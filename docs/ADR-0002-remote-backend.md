@@ -10,7 +10,7 @@ Approved
 
 O repositorio `dvn-workshop-maio` e um workshop AWS com multiplas stacks Terraform independentes, prefixadas com dois digitos (ex: `01-networking-stack-ai`). Atualmente, o state de cada stack e armazenado localmente (`terraform.tfstate`), o que apresenta riscos de perda de dados, impossibilita colaboracao em equipe e nao oferece mecanismos de locking para prevenir modificacoes concorrentes.
 
-E necessario criar uma stack `remote-backend` (sem prefixo numerico, excluida de operacoes bulk conforme `CLAUDE.md`) que provisione a infraestrutura para armazenamento remoto de state files. Apos provisionada, as demais stacks (como `01-networking-stack-ai`) devem ser migradas para utilizar esse backend.
+E necessario criar uma stack `remote-backend` (sem prefixo numerico, excluida de operacoes bulk conforme `AGENTS.md`) que provisione a infraestrutura para armazenamento remoto de state files. Apos provisionada, as demais stacks (como `01-networking-stack-ai`) devem ser migradas para utilizar esse backend.
 
 ### Contexto tecnico do projeto
 
@@ -205,6 +205,10 @@ dvn-workshop-production-terraform-state/
 ```
 
 A convencao e usar o **nome semantico da stack** (sem o prefixo numerico) como diretorio, seguido de `terraform.tfstate`.
+
+### Nota de implementacao no workspace atual
+
+No ambiente desta conversa, o bucket foi criado com o sufixo `-pablosilva` para garantir unicidade na sua assinatura AWS. A decisao arquitetural permanece a mesma; apenas o nome fisico do bucket variou por restricao de conta.
 
 ## Implementation Guidelines (para o DevOps Engineer Agent)
 

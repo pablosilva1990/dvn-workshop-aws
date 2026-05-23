@@ -187,3 +187,16 @@ override.tf.json
 terraform.rc
 
 # End of https://www.toptal.com/developers/gitignore/api/terraform,dotnetcore,node
+
+# macOS local metadata
+.DS_Store
+
+# Local VS Code workspace artifacts
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Local Copilot/agent memory cache (do not publish)
+.copilot-agent-assets/agent-memory/
